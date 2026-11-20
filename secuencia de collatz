@@ -1,0 +1,13 @@
+entero = int(input("introduce cualquier entero positivo mayor a uno:"))
+divisor = 2
+secuencia = []
+while True: 
+    (1 < entero < 1000000)
+    if entero % divisor == 0:
+        entero = entero // divisor
+    else:
+        entero = entero * 3 + 1
+    if entero == 1:
+            break    
+    secuencia.append(entero)
+print(f"La secuencia de Collatz es: {secuencia}")
